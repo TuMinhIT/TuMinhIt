@@ -1,99 +1,186 @@
 # 👋 Hi, I'm Minh Tú
 
-🚀 Backend Developer (.NET & Node.js) focused on building scalable systems, microservices, and high-performance APIs
+## Full Stack Developer (.NET • React • Node.js)
+
+I build scalable web applications with modern backend architecture and responsive frontend experiences.
+
+Passionate about designing clean APIs, scalable systems, and delivering production-ready software from database to deployment.
 
 ---
 
-## 🧑‍💻 About Me
+# 🚀 About Me
 
-* 🎓 Fresher Backend Developer with strong foundation in .NET & Node.js
-* ⚡ Experienced in building RESTful APIs, microservices, and event-driven systems
-* 🔥 Passionate about system design, performance optimization, and scalable architecture
-* 🌐 Able to work across frontend & mobile to deliver end-to-end solutions
+🎓 Fresh Graduate in Software Engineering
 
----
+💼 Full Stack Developer with backend-focused expertise
 
-## 🛠 Tech Stack
+⚡ Experienced in building enterprise applications, RESTful APIs, microservices, realtime systems, and modern React applications.
 
-### 💻 Backend (Core)
+❤️ Interested in
 
-* .NET 8, ASP.NET Core, Web API, Entity Framework Core
-* Node.js (Express, RESTful API, Microservices)
-
-### 🗄 Database & Storage
-
-* SQL Server, MongoDB
-* Redis (Caching, Redis Streams)
-
-### ⚙️ DevOps & Tools
-
-* Docker, Docker Compose
-* Git, GitHub
-* Swagger, Postman
-* CI/CD (basic)
-
-### 🧠 Architecture & System Design
-
-* RESTful API design
-* Microservices architecture
-* Clean Architecture, Layered Architecture
-* Event-driven architecture (Redis Streams, RabbitMQ)
-
-### 🔐 Security & Performance
-
-* JWT Authentication & Authorization
-* Rate Limiting
-* Caching strategies & performance optimization
-
-### 🌐 Frontend 
-
-* React, TypeScript
-* Tailwind CSS, HTML, CSS
-
-### 📱 Mobile (Supporting)
-
-* Flutter, React Native
----
-
-## 🚀 Featured Projects
-
-### 🔗 URL Shortener (High-performance System)
-
-* Designed scalable URL shortening system using Clean Architecture
-* Implemented Redis caching for fast redirect & reduced database load
-* Used Redis Streams for asynchronous processing & analytics
-* Applied rate limiting to control traffic
-
-👉 https://github.com/TuMinhIT/UrlShort
+- Scalable System Design
+- Clean Architecture
+- Distributed Systems
+- Cloud & DevOps
+- High Performance Backend
+- Modern Frontend Development
 
 ---
 
-### 🌱 Plant Doctor System (Microservices)
+# 🛠 Tech Stack
 
-* Built microservices-based system with API Gateway
-* Developed RESTful APIs for product, order, and knowledge management
-* Integrated AI API for plant disease prediction
-* Containerized services using Docker
+## Backend
 
-👉 https://github.com/TuMinhIT/PlantDoctor
+- .NET 8
+- ASP.NET Core
+- Entity Framework Core
+- Node.js
+- Express.js
+
+## Frontend
+
+- React
+- TypeScript
+- Tailwind CSS
+- HTML5
+- CSS3
+
+## Database
+
+- SQL Server
+- PostgreSQL
+- MongoDB
+- Redis
+
+## DevOps
+
+- Docker
+- Docker Compose
+- Git
+- GitHub
+- Swagger
+- Postman
+
+## Architecture
+
+- Clean Architecture
+- Layered Architecture
+- Microservices
+- Event-driven Architecture
+- Repository Pattern
+- Dependency Injection
+- RESTful APIs
+
+## Security & Performance
+
+- JWT Authentication
+- Authorization
+- Redis Caching
+- Redis Streams
+- RabbitMQ
+- Rate Limiting
+- Query Optimization
 
 ---
 
-### 🛒 E-commerce System (Microservices)
+# 🚀 Featured Projects
 
-* Designed distributed system with multiple services (User, Product, Order)
-* Implemented real-time features using WebSocket
-* Integrated search system and async communication between services
-* Built end-to-end system including frontend & backend
-👉 https://plant-doctor-web-client.vercel.app/
+## 🔗 URL Shortener
+
+High-performance URL shortening platform.
+
+### Highlights
+
+- Clean Architecture
+- Redis Cache
+- Redis Streams
+- Background Workers
+- Analytics Dashboard
+- Rate Limiting
+- React Admin Dashboard
+- Docker Deployment
+
+**Tech**
+
+.NET 8 • React • Redis • SQL Server • Docker
+
+🔗 GitHub
+
+https://github.com/TuMinhIT/UrlShort
 
 ---
 
-## 📫 Contact
+## 🌱 Plant Doctor Platform
 
-* 📧 Email: [vominhtu1212004@gmail.com](mailto:vominhtu1212004@gmail.com)
-* 🌐 Portfolio: https://minhtu-profile.vercel.app/
+Microservices-based agriculture platform integrating AI and E-commerce.
+
+### Highlights
+
+- API Gateway
+- Product Service
+- Order Service
+- Knowledge Service
+- AI Disease Prediction
+- Docker Containers
+- React Frontend
+
+**Tech**
+
+.NET • React • MongoDB • Docker • Gemini API
+
+GitHub
+
+https://github.com/TuMinhIT/PlantDoctor
 
 ---
 
-✨ Focused on becoming a backend engineer who can design and build scalable, production-ready systems
+## 📝 Realtime Collaborative Editor
+
+Google Docs-like collaborative editing platform.
+
+### Highlights
+
+- Realtime Collaboration
+- JWT Authentication
+- Section Permission
+- React + Syncfusion
+- Clean Architecture
+
+**Tech**
+
+ASP.NET Core • React • SQL Server • Zustand
+
+GitHub
+
+https://github.com/TuMinhIT/realtime_text_editor
+
+---
+
+# 📈 Currently Learning
+
+- Kubernetes
+- Azure
+- CI/CD
+- Design Patterns
+- Distributed Systems
+- AI-powered Applications
+
+---
+
+# 📫 Let's Connect
+
+📧 Email
+
+vominhtu1212004@gmail.com
+
+🌐 Portfolio
+
+https://minhtu-profile.vercel.app
+
+💻 GitHub
+
+https://github.com/TuMinhIT
+
+---
+
+> "Building scalable software that solves real-world problems."
