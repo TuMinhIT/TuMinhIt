@@ -1,35 +1,83 @@
-# 👋 Hi, I'm Minh Tú
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:3B82F6,100:06B6D4&text=Minh%20Tu&fontSize=58&fontColor=ffffff&desc=Full%20Stack%20Developer&descSize=24&animation=fadeIn"/>
+</p>
 
-## Full Stack Developer (.NET • React • Node.js)
+<h3 align="center">
+Building scalable web applications with .NET, React & Node.js
+</h3>
 
-I build scalable web applications with modern backend architecture and responsive frontend experiences.
+<p align="center">
 
-Passionate about designing clean APIs, scalable systems, and delivering production-ready software from database to deployment.
+<a href="mailto:vominhtu1212004@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/TuMinhIT">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://minhtu-profile.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
+</a>
+
+<a href="www.linkedin.com/in/võ-minh-tú-b7864b3aa">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+</p>
 
 ---
 
-# 🚀 About Me
+# 👋 About Me
 
 🎓 Fresh Graduate in Software Engineering
 
-💼 Full Stack Developer with backend-focused expertise
+💼 Full Stack Developer with strong backend expertise.
 
-⚡ Experienced in building enterprise applications, RESTful APIs, microservices, realtime systems, and modern React applications.
+I enjoy designing scalable backend systems while building modern frontend applications that provide excellent user experiences.
 
-❤️ Interested in
+### Areas of Interest
 
-- Scalable System Design
-- Clean Architecture
+- Backend Engineering
+- Full Stack Development
+- Microservices
 - Distributed Systems
-- Cloud & DevOps
-- High Performance Backend
-- Modern Frontend Development
+- Clean Architecture
+- High Performance APIs
+- AI-powered Applications
 
 ---
 
-# 🛠 Tech Stack
+# 📊 GitHub Statistics
 
-## Backend
+<p align="center">
+
+<img height="170"
+src="https://github-readme-stats-sigma-five.vercel.app/api?username=TuMinhIT&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170"
+src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=TuMinhIT&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img
+src="https://streak-stats.demolab.com?user=TuMinhIT&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,react,ts,tailwind,flutter,mongodb,postgres,mysql,redis,docker,git,github,vscode,postman"/>
+
+</p>
+
+### Backend
 
 - .NET 8
 - ASP.NET Core
@@ -37,7 +85,7 @@ Passionate about designing clean APIs, scalable systems, and delivering producti
 - Node.js
 - Express.js
 
-## Frontend
+### Frontend
 
 - React
 - TypeScript
@@ -45,23 +93,19 @@ Passionate about designing clean APIs, scalable systems, and delivering producti
 - HTML5
 - CSS3
 
-## Database
+### Mobile
+
+- Flutter
+- React Native
+
+### Database
 
 - SQL Server
 - PostgreSQL
 - MongoDB
 - Redis
 
-## DevOps
-
-- Docker
-- Docker Compose
-- Git
-- GitHub
-- Swagger
-- Postman
-
-## Architecture
+### Architecture
 
 - Clean Architecture
 - Layered Architecture
@@ -69,17 +113,26 @@ Passionate about designing clean APIs, scalable systems, and delivering producti
 - Event-driven Architecture
 - Repository Pattern
 - Dependency Injection
-- RESTful APIs
 
-## Security & Performance
+### Security & Performance
 
 - JWT Authentication
 - Authorization
-- Redis Caching
+- Redis Cache
 - Redis Streams
 - RabbitMQ
 - Rate Limiting
 - Query Optimization
+
+### DevOps
+
+- Docker
+- Docker Compose
+- Git
+- GitHub
+- Swagger
+- Postman
+- CI/CD (Basic)
 
 ---
 
@@ -87,48 +140,49 @@ Passionate about designing clean APIs, scalable systems, and delivering producti
 
 ## 🔗 URL Shortener
 
-High-performance URL shortening platform.
+A production-ready URL shortening platform built for high performance.
 
 ### Highlights
 
+- RESTful API
 - Clean Architecture
 - Redis Cache
 - Redis Streams
-- Background Workers
+- Background Worker
 - Analytics Dashboard
 - Rate Limiting
+- Docker
 - React Admin Dashboard
-- Docker Deployment
 
 **Tech**
 
-.NET 8 • React • Redis • SQL Server • Docker
+`.NET 8` `React` `Redis` `SQL Server` `Docker`
 
-🔗 GitHub
+🔗
 
 https://github.com/TuMinhIT/UrlShort
 
 ---
 
-## 🌱 Plant Doctor Platform
+## 🌱 Plant Doctor
 
-Microservices-based agriculture platform integrating AI and E-commerce.
+Microservices-based platform integrating AI, E-commerce and Knowledge Management.
 
 ### Highlights
 
 - API Gateway
-- Product Service
-- Order Service
-- Knowledge Service
-- AI Disease Prediction
-- Docker Containers
-- React Frontend
+- Microservices
+- AI Integration
+- Docker
+- Authentication
+- Product Management
+- Order Management
 
 **Tech**
 
-.NET • React • MongoDB • Docker • Gemini API
+`.NET` `React` `MongoDB` `Docker`
 
-GitHub
+🔗
 
 https://github.com/TuMinhIT/PlantDoctor
 
@@ -136,51 +190,56 @@ https://github.com/TuMinhIT/PlantDoctor
 
 ## 📝 Realtime Collaborative Editor
 
-Google Docs-like collaborative editing platform.
+Google Docs-like realtime collaborative editor.
 
 ### Highlights
 
-- Realtime Collaboration
 - JWT Authentication
+- Realtime Collaboration
 - Section Permission
-- React + Syncfusion
+- React
+- Syncfusion
 - Clean Architecture
 
 **Tech**
 
-ASP.NET Core • React • SQL Server • Zustand
+`.NET 8` `React` `SQL Server`
 
-GitHub
+🔗
 
 https://github.com/TuMinhIT/realtime_text_editor
 
 ---
 
-# 📈 Currently Learning
+# 📚 Currently Learning
 
 - Kubernetes
 - Azure
-- CI/CD
-- Design Patterns
-- Distributed Systems
-- AI-powered Applications
+- Advanced System Design
+- Event-driven Architecture
+- AI Applications
+- DevOps
 
 ---
 
-# 📫 Let's Connect
+# 📫 Contact
 
-📧 Email
+📧 **Email**
 
 vominhtu1212004@gmail.com
 
-🌐 Portfolio
+🌐 **Portfolio**
 
 https://minhtu-profile.vercel.app
 
-💻 GitHub
+💻 **GitHub**
 
 https://github.com/TuMinhIT
 
 ---
 
-> "Building scalable software that solves real-world problems."
+<p align="center">
+
+> Building scalable software that solves real-world problems.
+
+</p>
