@@ -1,80 +1,41 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:3B82F6,100:06B6D4&text=Minh%20Tu&fontSize=58&fontColor=ffffff&desc=Full%20Stack%20Developer&descSize=24&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:2563EB,100:06B6D4&text=Minh%20Tu&fontSize=58&fontColor=ffffff&desc=Backend-focused%20Full%20Stack%20Developer&descSize=22&animation=fadeIn" alt="Minh Tu header" />
 </p>
 
 <h3 align="center">
-Building scalable web applications with .NET, React & Node.js
+Building reliable backend systems and modern web applications
 </h3>
 
 <p align="center">
-
-<a href="mailto:vominhtu1212004@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/TuMinhIT">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://minhtu-profile.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
-
-<a href="www.linkedin.com/in/võ-minh-tú-b7864b3aa">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
+  <a href="mailto:vominhtu1212004@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/TuMinhIT">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://minhtu-profile.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/võ-minh-tú-b7864b3aa/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
 
 # 👋 About Me
 
-🎓 Fresh Graduate in Software Engineering
+🎓 Software Engineering Graduate  
+💼 Backend-focused Full Stack Developer
 
-💼 Full Stack Developer with strong backend expertise.
-
-I enjoy designing scalable backend systems while building modern frontend applications that provide excellent user experiences.
-
-### Areas of Interest
-
-- Backend Engineering
-- Full Stack Development
-- Microservices
-- Distributed Systems
-- Clean Architecture
-- High Performance APIs
-- AI-powered Applications
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<!-- <img height="170"
-src="https://github-readme-stats-sigma-five.vercel.app/api?username=TuMinhIT&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170"
-src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=TuMinhIT&layout=compact&theme=tokyonight&hide_border=true"/> -->
-
-</p>
-
-<p align="center">
-
-<img
-src="https://streak-stats.demolab.com?user=TuMinhIT&theme=tokyonight&hide_border=true"/>
-
-</p>
+I specialize in building maintainable backend systems and full-stack web applications using .NET, ASP.NET Core, PostgreSQL, SQL Server, and React. I enjoy working with clean architecture, RESTful APIs, AI-powered applications, and scalable system design.
 
 ---
 
 # 💻 Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,react,ts,tailwind,flutter,mongodb,postgres,mysql,redis,docker,git,github,vscode,postman"/>
-
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,react,ts,tailwind,flutter,postgres,mysql,mongodb,redis,docker,git,github,postman,vscode" alt="Tech stack" />
 </p>
 
 ### Backend
@@ -84,6 +45,7 @@ src="https://streak-stats.demolab.com?user=TuMinhIT&theme=tokyonight&hide_border
 - Entity Framework Core
 - Node.js
 - Express.js
+- RESTful APIs
 
 ### Frontend
 
@@ -93,46 +55,34 @@ src="https://streak-stats.demolab.com?user=TuMinhIT&theme=tokyonight&hide_border
 - HTML5
 - CSS3
 
-### Mobile
-
-- Flutter
-- React Native
-
 ### Database
 
-- SQL Server
 - PostgreSQL
+- SQL Server
 - MongoDB
 - Redis
 
-### Architecture
+### Architecture & Engineering
 
 - Clean Architecture
 - Layered Architecture
+- CQRS
 - Microservices
-- Event-driven Architecture
 - Repository Pattern
 - Dependency Injection
+- Event-driven Architecture
 
-### Security & Performance
+### Security & DevOps
 
 - JWT Authentication
-- Authorization
+- Role-based Authorization
+- Rate Limiting
 - Redis Cache
 - Redis Streams
-- RabbitMQ
-- Rate Limiting
-- Query Optimization
-
-### DevOps
-
 - Docker
-- Docker Compose
-- Git
-- GitHub
 - Swagger
 - Postman
-- CI/CD (Basic)
+- CI/CD Fundamentals
 
 ---
 
@@ -140,74 +90,72 @@ src="https://streak-stats.demolab.com?user=TuMinhIT&theme=tokyonight&hide_border
 
 ## 🔗 URL Shortener
 
-A production-ready URL shortening platform built for high performance.
+A high-performance URL shortening platform with fast redirection, click analytics, and traffic control.
 
-### Highlights
+**Highlights**
 
-- RESTful API
-- Clean Architecture
-- Redis Cache
-- Redis Streams
-- Background Worker
-- Analytics Dashboard
-- Rate Limiting
-- Docker
-- React Admin Dashboard
+- RESTful APIs with Controller–Service–Repository architecture
+- Redis caching and Redis Streams for asynchronous analytics
+- Background workers and rate limiting
+- React dashboard for URL and analytics management
+- Dockerized deployment
 
-**Tech**
+**Tech:** `.NET 8` `React` `Redis` `SQL Server` `Docker`
 
-`.NET 8` `React` `Redis` `SQL Server` `Docker`
+🔗 [Repository](https://github.com/TuMinhIT/UrlShort)
 
-🔗
+---
 
-https://github.com/TuMinhIT/UrlShort
+## ❄️ FixHomeService (FixHub)
+
+A web application for residential air-conditioning and appliance services, including product browsing, service booking, AI-powered diagnosis, order management, and backend payment integration.
+
+**Highlights**
+
+- Clean Architecture RESTful APIs with CQRS/MediatR and EF Core
+- RAG-based AI assistant using Gemini embeddings and PostgreSQL pgvector
+- Semantic search with HNSW indexing and background knowledge-base processing
+- JWT authentication and role-based authorization
+- Responsive React interface for customers and administrators
+- Deployed frontend and Dockerized backend ready for deployment
+
+**Tech:** `.NET 8` `PostgreSQL` `pgvector` `Gemini API` `React` `TypeScript` `Docker`
+
+🔗 [Backend](https://github.com/TuMinhIT/FixHub) · [Frontend](https://github.com/TuMinhIT/FixHubWeb)
 
 ---
 
 ## 🌱 Plant Doctor
 
-Microservices-based platform integrating AI, E-commerce and Knowledge Management.
+A microservices-based platform integrating AI, e-commerce, and knowledge management.
 
-### Highlights
+**Highlights**
 
-- API Gateway
-- Microservices
-- AI Integration
-- Docker
-- Authentication
-- Product Management
-- Order Management
+- API Gateway and microservices architecture
+- AI integration and authentication
+- Product and order management
+- React frontend and Dockerized services
 
-**Tech**
+**Tech:** `.NET` `React` `MongoDB` `Docker`
 
-`.NET` `React` `MongoDB` `Docker`
-
-🔗
-
-https://github.com/TuMinhIT/PlantDoctor
+🔗 [Repository](https://github.com/TuMinhIT/PlantDoctor)
 
 ---
 
 ## 📝 Realtime Collaborative Editor
 
-Google Docs-like realtime collaborative editor.
+A Google Docs-like collaborative document editor with real-time editing and permission management.
 
-### Highlights
+**Highlights**
 
-- JWT Authentication
-- Realtime Collaboration
-- Section Permission
-- React
-- Syncfusion
-- Clean Architecture
+- JWT authentication and role-based permissions
+- Real-time document collaboration
+- Section-level access control
+- Clean Architecture backend
 
-**Tech**
+**Tech:** `.NET 8` `React` `SQL Server` `Syncfusion`
 
-`.NET 8` `React` `SQL Server`
-
-🔗
-
-https://github.com/TuMinhIT/realtime_text_editor
+🔗 [Repository](https://github.com/TuMinhIT/realtime_text_editor)
 
 ---
 
@@ -224,22 +172,11 @@ https://github.com/TuMinhIT/realtime_text_editor
 
 # 📫 Contact
 
-📧 **Email**
-
-vominhtu1212004@gmail.com
-
-🌐 **Portfolio**
-
-https://minhtu-profile.vercel.app
-
-💻 **GitHub**
-
-https://github.com/TuMinhIT
-
----
+- Email: [vominhtu1212004@gmail.com](mailto:vominhtu1212004@gmail.com)
+- Portfolio: [minhtu-profile.vercel.app](https://minhtu-profile.vercel.app/)
+- LinkedIn: [Minh Tu](https://www.linkedin.com/in/võ-minh-tú-b7864b3aa/)
+- GitHub: [TuMinhIT](https://github.com/TuMinhIT)
 
 <p align="center">
-
-> Building scalable software that solves real-world problems.
-
+  Building scalable software that solves real-world problems.
 </p>
